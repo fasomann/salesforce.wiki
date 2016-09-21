@@ -164,21 +164,28 @@ curl -H "X-Access-Token: 905d7e4f2f8e1b5db7a1a7f83064c2d1" "http://api2.tradelab
 * **Execution (rf=json_array)**
 
 ```bash
-curl -X GET -H "X-Access-Token: 4e83cd6b078bb0a642d71a98994e2c77" "http://api2.tradelab.fr/advertisers/486/insertionorders/1555013?dsp=dbm"
+curl -X GET -H "X-Access-Token: a34b71273369a24bcf1186db14b4c195" "http://api2.tradelab.fr/advertisers/758/insertionorders/1486340?dsp=dbm"
 ```
 
 * **Response**
 
 ```json
 {
-    "insertion_orders": [
-        {
-            "id": "1555013",
-            "advertiser_id": "486",
-            "dsp": "dbm",
-            "name": "Futuroscope preroll 2015"
-        }
-    ]
+  "insertion_orders": [
+    {
+      "id": "1486340",
+      "advertiser_id": "758",
+      "dsp": "dbm",
+      "name": "OI FNAC DEC 2014",
+      "budget": 17500,
+      "budget_type": "Amount",
+      "start": "2014-12-11 00:00:00",
+      "end": "2014-12-24 23:59:00",
+      "days_total": 14,
+      "days_elapsed": 14,
+      "days_remaining": 0
+    }
+  ]
 }
 ```
 

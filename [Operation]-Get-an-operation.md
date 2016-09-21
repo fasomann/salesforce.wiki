@@ -33,6 +33,18 @@ X-Access-Token
  * 403: The currently logged user cannot access the service.
  * 500: Error with database access or other internal issue.
 
+### Output
+
+* broadcast_status
+
+    The `broadcast_status` is a read-only value of the ouput and give an overall status of the broadcast-ability of the operation, taking into account `tz_date_from`, `tz_date_to`, `timezone`, `status`, `sync_status` and the current date. Possible values are:
+    - `draft` (not ready)
+    - `future` (ready but start at a future date)
+    - `ended` (the end date is past)
+    - `live` (broadcasting)
+    - `inactive` (ready, starting at a future date but manually disabled)
+    - `paused` (ready for current broadcasting but manually disabled)
+
 ### Example
 
 ```bash
@@ -63,7 +75,8 @@ curl -X GET -H "X-Access-Token: 4e83cd6b078bb0a642d71a98994e2c77" "http://api2.t
           "imps_min": null,
           "imps_max": null,
           "status": "pending",
-          "sync_status": null
+          "sync_status": null,
+          "broadcast_status": "draft"
         }
       ]
     }
@@ -101,7 +114,8 @@ curl -X GET -H "X-Access-Token: <token>" "http://api2.tradelab.fr/advertisers/89
           "imps_min": null,
           "imps_max": null,
           "status": "pending",
-          "sync_status": null
+          "sync_status": null,
+          "broadcast_status": "draft"
         }
       }
     }

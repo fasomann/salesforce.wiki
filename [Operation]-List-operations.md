@@ -52,6 +52,18 @@ X-UI
  * 404: If the advertiser does not exists.
  * 500: Error with database access or other internal issue.
 
+### Output
+
+* broadcasting_status
+
+    The `broadcasting_status` is a read-only value of the ouput and give an overall status of the broadcast-ability of the operation, taking into account `tz_date_from`, `tz_date_to`, `timezone`, `status`, `sync_status` and the current date. Possible values are:
+    - `draft` (not ready)
+    - `future` (ready but start at a future date)
+    - `ended` (the end date is past)
+    - `live` (broadcasting)
+    - `inactive` (ready, starting at a future date but manually disabled)
+    - `paused` (ready for current broadcasting but manually disabled)
+
 ### Example (Client) - get associated advertisers
 
 * **Execution**
@@ -84,7 +96,8 @@ curl -X GET -H "X-Access-Token: 4e83cd6b078bb0a642d71a98994e2c77" "http://api2.t
           "imps_min": null,
           "imps_max": null,
           "status": "pending",
-          "sync_status": ""
+          "sync_status": "",
+          "broadcast_status": "draft"
         },
         {
           "op_id": 64,
@@ -103,7 +116,8 @@ curl -X GET -H "X-Access-Token: 4e83cd6b078bb0a642d71a98994e2c77" "http://api2.t
           "imps_min": null,
           "imps_max": null,
           "status": "pending",
-          "sync_status": ""
+          "sync_status": "",
+          "broadcast_status": "draft"
         },
         {
           "op_id": 63,
@@ -122,7 +136,8 @@ curl -X GET -H "X-Access-Token: 4e83cd6b078bb0a642d71a98994e2c77" "http://api2.t
           "imps_min": null,
           "imps_max": null,
           "status": "pending",
-          "sync_status": "unsync"
+          "sync_status": "unsync",
+          "broadcast_status": "draft"
         }
       ]
     }
@@ -167,7 +182,8 @@ curl -X GET -H "X-Access-Token: 4e83cd6b078bb0a642d71a98994e2c77" "http://api2.t
           "imps_min": null,
           "imps_max": null,
           "status": "pending",
-          "sync_status": null
+          "sync_status": null,
+          "broadcast_status": "draft"
         },
         "41": {
           "op_id": 41,
@@ -186,7 +202,8 @@ curl -X GET -H "X-Access-Token: 4e83cd6b078bb0a642d71a98994e2c77" "http://api2.t
           "imps_min": null,
           "imps_max": null,
           "status": "pending",
-          "sync_status": null
+          "sync_status": null,
+          "broadcast_status": "draft"
         },
         "42": {
           "op_id": 42,
@@ -205,7 +222,8 @@ curl -X GET -H "X-Access-Token: 4e83cd6b078bb0a642d71a98994e2c77" "http://api2.t
           "imps_min": null,
           "imps_max": null,
           "status": "pending",
-          "sync_status": null
+          "sync_status": null,
+          "broadcast_status": "draft"
         }
       }
     }
