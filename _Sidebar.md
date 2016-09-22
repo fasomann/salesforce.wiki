@@ -1,11 +1,13 @@
 
-## Insertion Orders
+
+# Tradelab api guide for Salesforce
+
+### Insertion Orders
 
 - [List insertion orders](https://github.com/fasomann/salesforce/wiki/%5BInsertionOrder%5D-List)
 - [View insertion order](https://github.com/fasomann/salesforce/wiki/%5BInsertionOrder%5D-View-Details)
 
-
-## Operations
+### Operations
 
 - [List operations](https://github.com/fasomann/salesforce/wiki/%5BOperation%5D-List-operations)
 - [Get an operation](https://github.com/fasomann/salesforce/wiki/%5BOperation%5D-Get-an-operation)
@@ -16,8 +18,7 @@
 - [Unbind an operation from a scenario](https://github.com/fasomann/salesforce/wiki/%5BOperation%5D-Unbind-an-operation-from-a-scenario)
 - [Synchronize an operation to AppNexus](https://github.com/fasomann/salesforce/wiki/Synchronize-an-operation-to-AppNexus)
 
-
-## Scenarios
+### Scenarios
 
 - [List scenarios](https://github.com/fasomann/salesforce/wiki/%5BScenario%5D-List-scenarios)
 - [Get an scenario](https://github.com/fasomann/salesforce/wiki/%5BScenario%5D-Get-a-scenario)
@@ -25,8 +26,7 @@
 - [Update a scenario](https://github.com/fasomann/salesforce/wiki/%5BScenario%5D-Update-a-scenario)
 - [Delete a scenario](https://github.com/fasomann/salesforce/wiki/%5BScenario%5D-Delete-a-scenario)
 
-
-## Strategies
+### Strategies
 
 - [List strategies](https://github.com/fasomann/salesforce/wiki/%5BStrategy%5D-List-the-strategies)
 - [Get an strategy](https://github.com/fasomann/salesforce/wiki/%5BStrategy%5D-Get-a-strategy)
@@ -37,3 +37,4 @@
 - [Bind a creative](https://github.com/fasomann/salesforce/wiki/%5BCreative%5D-Bind-Creative)
 - [Unbind a creative](https://github.com/fasomann/salesforce/wiki/%5BCreative%5D-Unbind-Creative)
 - [List bound creatives](https://github.com/fasomann/salesforce/wiki/%5BCreative%5D-List-Bound-Creatives)
+
